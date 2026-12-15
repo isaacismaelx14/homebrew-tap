@@ -3,17 +3,17 @@
 class Devsweep < Formula
   desc "Finds developer junk on a Mac and reclaims only what is provably safe"
   homepage "https://github.com/isaacismaelx14/devsweep"
-  version "0.6.0"
+  version "0.6.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/isaacismaelx14/devsweep/releases/download/v0.6.0/devsweep_0.6.0_darwin_arm64.tar.gz"
-      sha256 "4a37addd3d0f6a373cb78db8ae36b737b8d5609ec39dc705a2f8f855ea948fde"
+      url "https://github.com/isaacismaelx14/devsweep/releases/download/v0.6.1/devsweep_0.6.1_darwin_arm64.tar.gz"
+      sha256 "390f04edb7781735e1408af14e944e14223e66371177f30fd30c7732f3418a1e"
     end
     on_intel do
-      url "https://github.com/isaacismaelx14/devsweep/releases/download/v0.6.0/devsweep_0.6.0_darwin_amd64.tar.gz"
-      sha256 "a70ae50ab0202258b2e6a513224421053ecce22f55a3687cc1b5876783e463cb"
+      url "https://github.com/isaacismaelx14/devsweep/releases/download/v0.6.1/devsweep_0.6.1_darwin_amd64.tar.gz"
+      sha256 "35af89269c6db957bb0c75f1509aae38adc6a5f7366a8b68eb4714e167d7797d"
     end
   end
 
