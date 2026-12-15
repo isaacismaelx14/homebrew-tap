@@ -4,7 +4,11 @@ Homebrew formulae and casks for apps by Isaac Martinez.
 
 ```sh
 brew tap isaacismaelx14/tap
+brew trust isaacismaelx14/tap
 ```
+
+Homebrew only loads formulae and casks from taps you trust, so run
+`brew trust` once after tapping.
 
 | Install | What you get |
 |---|---|
